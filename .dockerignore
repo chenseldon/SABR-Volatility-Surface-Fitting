@@ -1,0 +1,16 @@
+.git
+.env
+.venv
+__pycache__
+*.pyc
+*.db
+*.sqlite3
+*.log
+.pytest_cache
+.ruff_cache
+frontend/node_modules
+frontend/dist
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+docs/images/curve-lab-concept.png

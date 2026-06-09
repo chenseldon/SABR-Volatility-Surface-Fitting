@@ -1,0 +1,10 @@
+{
+  "name": "sabr-volatility-surface-fitting",
+  "private": true,
+  "scripts": {
+    "dev:stack": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:test": "npm --prefix frontend run test",
+    "smoke": "node scripts/runtime-smoke.cjs"
+  }
+}

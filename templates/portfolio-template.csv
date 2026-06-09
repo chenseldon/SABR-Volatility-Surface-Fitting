@@ -1,0 +1,7 @@
+portfolio,book,instrument_id,quantity,cost_price
+Main,Equity,SPY,50,575
+Main,Vol,SPY-20261218-C-600,2,12.5
+Main,Hedge,SPY-20261218-P-560,-1,10.2
+China,Equity,510300,10000,4.02
+China,Vol,510300-20261223-C-4.10,3,0.18
+China,Hedge,510300-20261223-P-3.90,-2,0.14
